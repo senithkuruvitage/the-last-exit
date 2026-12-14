@@ -1,0 +1,26 @@
+.godot/
+
+# Build and export directories
+build/
+builds/
+exports/
+
+# Export credentials
+export_credentials.cfg
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.idea/
